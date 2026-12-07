@@ -35,5 +35,7 @@ Park, C.; <ins>Lee, J.</ins>; <ins>Kang, S.</ins>; Lee, D.; Ham, G.; Kim, S.; Ki
 
 Kwon, H.-Y.; Cho, H.; Lee, S. H.; Kim, S.; <ins>Faleti, A. I.</ins>; <ins>Song, H.</ins>; **Son, C.Y.**; Kang* N.-Y,; and Chang Y.-T.*; "A Fatty-Acid-Uptake-Based Fluorescent Probe for Cross-Species Detection of M2 Macrophages" accepted in Smart Molecules 
 
+Cho, S. Y.†; <ins>Shin, D.†</ins>; Jang, T.; Ahn, Y.; **Son, C. Y.\***; Byeon, H. R.*; "Non-Innocent Ligands in the Li⁺ Solvation Shell: Ligand Exchange Governs Interfacial Chemistry in Lithium Metal Batteries" accepted in JACS
+
 {% include list.html data="citations_corr" component="citation_test" style="rich" %}
 
