@@ -1,5 +1,23 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: https://doi.org/10.1021/jacs.6c16673
+  title: 'Noninnocent Ligands in the Li+ Solvation Shell: Ligand Exchange Governs
+    Interfacial Chemistry in Lithium Metal Batteries'
+  authors:
+  - Seon Yeong Cho
+  - Donguk Shin
+  - Taegyu Jang
+  - Yuha Ahn
+  - Chang Yun Son
+  - Hye Ryung Byon
+  publisher: "Journal of the American\r\nChemical Society"
+  date: '2026-12-13'
+  link: https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c16673/5493129/Noninnocent-Ligands-in-the-Li-Solvation-Shell
+  type: null
+  image: null
+  description: null
+  plugin: sources.py
+  file: sources.yaml
 - id: https://doi.org/10.1126/sciadv.aeg5924
   title: Spatial control of enzyme orientation at the lipid droplet interface enables
     regio- and chemoselective metabolic flux
