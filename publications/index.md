@@ -24,6 +24,8 @@ Lee, M.; Kang, T.; <ins>Lee, J.</ins>; <ins>Kang, S.</ins>; **Son, C. Y.**; Kang
 
 Park, C.; <ins>Lee, J.</ins>; <ins>Kang, S.</ins>; Lee, D.; Ham, G.; Kim, S.; Kim, M.; **Son, C.Y.\***; Cha, H.\*; "Mechanistic Understanding of Organic Photovoltaic Degradation through the Interplay of Structural Evolution, Electronic States, and Charge-Carrier Dynamics" submitted
 
+Hong, J.†; <ins>Lee, S.†</ins>; Kang, S.†; Bae, J.-H.†; Park, S.G.†; <ins>Jeong, S.</ins>; <ins>Kim, S.</ins>; Roh, J.; Kübel, C.; Lee, K.H.; **Son, C.Y\***.; Chun, D.W.\*; “Quasi-van der Waals Epitaxy of Ionic Crystals at the Graphene–Water Interface” submitted
+
 
 ## Published
 
